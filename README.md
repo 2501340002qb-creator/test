@@ -1,5 +1,5 @@
 # test
-練習用のリポジトリですよ。
+練習用のリポジトリです。
 <html>
     <head>
         <meta charset="utf-8">
